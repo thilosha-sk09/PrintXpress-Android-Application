@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PrintXpress" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/px_primary</item>
+        <item name="colorPrimaryVariant">@color/px_primary_dark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/px_secondary</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="android:colorBackground">@color/px_background</item>
+        <item name="android:statusBarColor">@color/px_primary_dark</item>
+        <item name="android:textColorPrimary">@color/px_text</item>
+        <item name="android:textColorSecondary">@color/px_text_muted</item>
+    </style>
+
+    <style name="Text.Title" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textColor">@color/px_text</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Text.Section" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textColor">@color/px_primary_dark</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginTop">20dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+
+    <style name="Text.Body" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="android:textColor">@color/px_text</item>
+    </style>
+
+    <style name="Text.Muted" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textColor">@color/px_text_muted</item>
+    </style>
+
+    <style name="Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">@color/px_surface</item>
+        <item name="android:layout_marginBottom">12dp</item>
+    </style>
+
+    <style name="Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Dropdown" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="android:layout_marginBottom">10dp</item>
+    </style>
+</resources>

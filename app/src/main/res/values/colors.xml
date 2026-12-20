@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="px_primary">#0E7490</color>
+    <color name="px_primary_dark">#155E75</color>
+    <color name="px_secondary">#DB2777</color>
+    <color name="px_accent">#F59E0B</color>
+    <color name="px_background">#F5F8FA</color>
+    <color name="px_surface">#FFFFFF</color>
+    <color name="px_text">#1F2937</color>
+    <color name="px_text_muted">#6B7280</color>
+    <color name="px_success">#15803D</color>
+    <color name="px_danger">#DC2626</color>
+    <color name="px_divider">#E5E7EB</color>
+</resources>

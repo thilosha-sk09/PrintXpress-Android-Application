@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/sort_price_low" android:title="@string/product_list_menu_price_low_to_high" app:showAsAction="never" />
+    <item android:id="@+id/sort_price_high" android:title="@string/product_list_menu_price_high_to_low" app:showAsAction="never" />
+    <item android:id="@+id/sort_name" android:title="@string/product_list_menu_name_a_to_z" app:showAsAction="never" />
+</menu>
